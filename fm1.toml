@@ -1,0 +1,22 @@
+# LYRA-KS: Polyphonic Extended Karplus-Strong Synthesizer for M-VAVE FM-1
+name = "LYRAKS"
+id_prefix = "FM-1_65"
+usb_manufacturer = "LYRA-KS"
+usb_product = "LYRA-KS FM-1"
+o2 = ["dsp/lyra_dsp.c"]
+include = ["dsp"]
+words = "words.tsv"
+ble = true
+ble_stack = "own"
+ble_pairing = true
+companion = true
+tagline = "Polyphonic Karplus-Strong synthesizer with lush chorus, delay, and reverb"
+repo = "https://github.com/charlesvestal/fm1-base"
+licence = "MPL-2.0"
+credits = "Built on fm1-base and felucca-bsp (MPL-2.0)."
+author = "Lyra-KS FM-1"
+description = "6-voice polyphonic Extended Karplus-Strong physical modeling synthesizer for the M-VAVE FM-1 with 6 exciter types (pick, finger, mallet, metal, bow, breath), 4-mode lush stereo analog chorus, stereo ping-pong tape delay, Dattorro modulated stereo reverb, 36 factory presets, and 64 saveable preset slots."
+tags = ["synth"]
+install = "https://thefirmwarehub.com/"
+site = "https://github.com/charlesvestal/fm1-base"
+screenshot = "docs/img/screen-home.png"

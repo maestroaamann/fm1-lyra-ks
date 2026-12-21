@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: MPL-2.0
+# Screen reader words for LYRA-KS Karplus-Strong synthesizer
+# url: https://example.com/lyra-ks/words/
+LYRA-KS	lyra karplus strong
+STRING	string
+CHORUS	chorus
+DELAY	delay
+REVERB	reverb
+PICK	pick
+FINGER	finger
+MALLET	mallet
+METAL	metal
+BOW	bow
+BREATH	breath
+SILK	silk
+JUNO	juno
+ENSEM	ensemble
+HALO	halo
+SAVED	saved
+DEMO	demo

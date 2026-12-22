@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "lyraks",
+  "name": "LYRA-KS",
+  "author": "Maestro Aamann",
+  "license": "MPL-2.0",
+  "tagline": "Polyphonic Karplus-Strong synthesizer with lush chorus, delay, and reverb",
+  "description": "6-voice polyphonic Extended Karplus-Strong physical modeling synthesizer for the M-VAVE FM-1 with 6 exciter types (pick, finger, mallet, metal, bow, breath), 4-mode lush stereo analog chorus, stereo ping-pong tape delay, Dattorro modulated stereo reverb, 36 factory presets, and 64 saveable preset slots.",
+  "tags": ["synth"],
+  "install": "https://github.com/maestroaamann/fm1-lyra-ks/releases/latest",
+  "site": "https://github.com/charlesvestal/fm1-base",
+  "source": "https://github.com/maestroaamann/fm1-lyra-ks",
+  "screenshot": "docs/img/screen-home.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["bluetooth-midi", "usb-audio-in", "usb-audio-out", "velocity", "pressure", "screen-reader", "companion"]
+  },
+  "credits": "Built on fm1-base and felucca-bsp (MPL-2.0)."
+}

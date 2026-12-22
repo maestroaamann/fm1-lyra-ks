@@ -1,0 +1,10 @@
+{
+  "displayname": "LYRA-KS",
+  "what": "Six-voice Karplus-Strong physical modeling plucked-string synthesizer with exciter shaping, damping, body resonance, stereo ensemble chorus, ping-pong delay, lush hall reverb, 36 factory presets, and 64 user slots.",
+  "author": "Maestro Aamann",
+  "kinds": [
+    "synth"
+  ],
+  "image": "docs/img/screen-home.png",
+  "color": "#48D6B4"
+}
